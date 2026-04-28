@@ -1,0 +1,301 @@
+/* Cole aqui o CSS do Studio Victoria Coelho. */
+/* ============================= */
+/* CSS - STUDIO VICTORIA COELHO */
+/* ============================= */
+
+/* CORES DO SITE */
+:root {
+  --bg: #fff6f8;
+  --accent: #c77794;
+  --dark: #9f7a38;
+  --text: #222;
+  --white: #ffffff;
+}
+
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* CORPO */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, var(--bg), #ffffff);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 7%;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+}
+
+/* LOGO */
+.logo {
+  font-weight: 800;
+  color: var(--dark);
+  font-size: 1.1rem;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  gap: 16px;
+  font-size: .95rem;
+}
+
+.menu a:hover {
+  color: var(--accent);
+}
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+
+.hero {
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 7%;
+  background: radial-gradient(circle at right, var(--accent), transparent 32%);
+}
+
+.hero div {
+  max-width: 720px;
+  background: rgba(255,255,255,.8);
+  padding: 40px;
+  border-radius: 28px;
+}
+
+/* TAG */
+.tag {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--dark);
+  color: white;
+  font-size: .85rem;
+}
+
+/* TEXTOS */
+h1 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  color: var(--dark);
+  margin-bottom: 18px;
+}
+
+h2 {
+  color: var(--dark);
+  margin-bottom: 20px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+/* ============================= */
+/* BOTÕES */
+/* ============================= */
+
+.btn {
+  background: var(--accent);
+  color: white;
+  padding: 14px 22px;
+  border-radius: 999px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* ============================= */
+/* SEÇÕES */
+/* ============================= */
+
+.section {
+  padding: 70px 7%;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+/* CARDS */
+.card,
+.text-box,
+.contact-box {
+  background: rgba(255,255,255,.9);
+  padding: 26px;
+  border-radius: 24px;
+}
+
+/* ============================= */
+/* SOBRE (FOTO + TEXTO) */
+/* ============================= */
+
+.sobre-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* FOTO */
+.foto-cliente img {
+  width: 280px;
+  height: 280px;
+
+  object-fit: cover;
+  border-radius: 50%;
+
+  border: 4px solid var(--accent);
+}
+
+/* ============================= */
+/* GALERIA 3x3 */
+/* ============================= */
+
+.gallery {
+  padding: 50px 7%;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  justify-items: center;
+}
+
+/* IMAGENS */
+.gallery img {
+  width: 100%;
+  max-width: 280px;
+  height: 280px;
+
+  object-fit: cover;
+  border-radius: 15px;
+
+  border: 2px solid var(--accent);
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ============================= */
+/* CONTATO */
+/* ============================= */
+
+.contact-box {
+  max-width: 760px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* ============================= */
+/* BOTÕES FLUTUANTES */
+/* ============================= */
+
+/* WHATSAPP */
+.whatsapp-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+
+  width: 60px;
+  height: 60px;
+
+  border-radius: 50%;
+  background: #25D366;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-size: 28px;
+
+  z-index: 999;
+}
+
+/* INSTAGRAM */
+.instagram-float {
+  position: fixed;
+  right: 20px;
+  bottom: 90px;
+
+  width: 60px;
+  height: 60px;
+
+  border-radius: 50%;
+  background: var(--accent);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-size: 26px;
+
+  z-index: 999;
+}
+
+/* HOVER */
+.whatsapp-float:hover,
+.instagram-float:hover {
+  transform: scale(1.1);
+}
+
+/* ============================= */
+/* RESPONSIVO */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu {
+    gap: 10px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .foto-cliente img {
+    width: 220px;
+    height: 220px;
+  }
+}
